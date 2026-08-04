@@ -1,6 +1,6 @@
 # Hi, I'm Mohamed Ali Benmahiddine 👋
 
-Embedded Hardware Development Engineer with 11 years of experience in GPS tracking systems and electronic product development.
+Embedded Hardware Development Engineer with 11 years of experience in embedded systems, GPS tracking solutions and electronic product development.
 
 ## 🔧 Technologies
 
